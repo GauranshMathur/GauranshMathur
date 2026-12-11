@@ -33,6 +33,7 @@
 
 ### Blogs posts
 <!-- BLOG-POST-LIST:START -->
+- [[Quick Bites] Networking](https://gauranshmathur.site/quick-bites-networking/)
 - [[Quick Bites] Gateways](https://gauranshmathur.site/quick-bites-gateways/)
 - [[Quick Bites] Common Services](https://gauranshmathur.site/quick-bites-common-services/)
 - [[Quick Bites] Firewall](https://gauranshmathur.site/quick-bites-firewall/)
@@ -42,7 +43,6 @@
 - [Floci vs LocalStack](https://gauranshmathur.site/floci-vs-localstack/)
 - [Another Day, Another CVE](https://gauranshmathur.site/another-day-another-cve/)
 - [Demystifying Geforce Now: KubeVirt &amp; Openshift](https://gauranshmathur.site/geforcenowdemystified/)
-- [Access Claude Code Remotely: Claude Remote](https://gauranshmathur.site/claude-code-remote/)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
